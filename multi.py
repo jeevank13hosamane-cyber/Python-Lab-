@@ -9,5 +9,7 @@ while True:
     ch=input("Do you want to continue for another number? (YES/NO) :")
     if ch == 'YES':
         continue
-    else:
+    elif ch=='NO':
         break
+    else:
+        print("Invalid input. Please enter YES or NO.")
